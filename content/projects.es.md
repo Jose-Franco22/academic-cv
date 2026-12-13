@@ -11,6 +11,41 @@ sections:
     content:
       title: Proyectos
       items:
+        - title: TeamUp, buscador de equipos para el proyecto final
+          org: Proyecto final de CSCI 4390, UTRGV
+          date: septiembre 2026 – diciembre 2026
+          icon: hero/user-group
+          summary: |-
+            - Desarrollé TeamUp con tres compañeros: una aplicación web en React donde los estudiantes de ciencias de la computación de UTRGV publican ideas para su proyecto final, indican los puestos que necesitan y encuentran compañeros por sus habilidades en lugar de por chats grupales.
+            - Conecté el frontend directamente a Supabase, con inicio de sesión de Microsoft limitado a cuentas @utrgv.edu y seguridad a nivel de fila en Postgres que decide quién puede leer y cambiar cada registro.
+            - Desarrollé notificaciones por correo con opción de darse de baja, recordatorios antes de la fecha límite para formar equipos, un resumen semanal para los asesores y una página de equipo que muestra los commits recientes de cada miembro en GitHub.
+            - Agregué herramientas para el instructor: inscripción por semestre, solicitudes a profesores de CS para asesorar proyectos y seguimiento de las entregas atrasadas de cada equipo.
+            - Hice más de 100 commits, la mayor cantidad del equipo, y escribí pruebas con Vitest y pgTAP que se ejecutan en GitHub Actions con cada push.
+          tools:
+            - { name: React, icon: devicon/react }
+            - { name: JavaScript, icon: devicon/javascript }
+            - { name: Supabase, icon: devicon/supabase }
+            - { name: PostgreSQL, icon: devicon/postgresql }
+            - { name: Vitest, icon: devicon/vitest }
+            - { name: Git, icon: devicon/git }
+          links:
+            - text: Repositorio en GitHub
+              url: https://github.com/Jose-Franco22/TeamUp
+          figures:
+            - src: uploads/projects/teamup-browse.png
+              wide: true
+              alt: Página de proyectos de TeamUp en modo oscuro, con tarjetas de proyectos abiertos, los puestos que le faltan a cada equipo, sus miembros y los lugares disponibles
+              title: Proyectos abiertos
+              caption: Los estudiantes buscan proyectos abiertos y ven qué puestos faltan y qué tan bien encajan sus habilidades.
+            - src: uploads/projects/teamup-team.png
+              alt: Página de equipo de TeamUp con el proyecto, su asesor, el puesto y la disponibilidad semanal de cada miembro y la actividad reciente en GitHub
+              title: Página del equipo
+              caption: Los miembros, puestos, asesor y commits recientes de cada equipo en un solo lugar.
+            - src: uploads/projects/teamup-admin.png
+              alt: Panel del instructor en TeamUp con el número de equipos formados y abiertos, una tabla de todos los equipos y una lista de estudiantes sin equipo
+              title: Panel del instructor
+              caption: El instructor da seguimiento a cada equipo y encuentra a los estudiantes que todavía no tienen uno.
+
         - title: StudyBuddy, buscador de grupos de estudio
           org: Proyecto final de Ingeniería de Software
           date: octubre 2025 – diciembre 2025

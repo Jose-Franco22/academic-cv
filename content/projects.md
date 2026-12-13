@@ -11,6 +11,41 @@ sections:
     content:
       title: Projects
       items:
+        - title: TeamUp, a Senior Project Team Finder
+          org: CSCI 4390 Senior Project, UTRGV
+          date: September 2026 – December 2026
+          icon: hero/user-group
+          summary: |-
+            - Built TeamUp with three teammates: a React web app where UTRGV computer science students post senior project ideas, list the roles they need, and find teammates by skill instead of through group chats.
+            - Connected the frontend directly to Supabase, with Microsoft sign-in limited to @utrgv.edu accounts and Postgres row-level security deciding who can read and change each record.
+            - Built email notifications with an opt-out, reminders before the team formation deadline, a weekly digest for faculty advisers, and a team page that shows each member's recent GitHub commits.
+            - Added instructor tools for semester enrollment, requesting CS faculty as project advisers, and tracking each team's overdue milestones.
+            - Made over 100 commits, the most on the team, and wrote Vitest and pgTAP tests that run in GitHub Actions on every push.
+          tools:
+            - { name: React, icon: devicon/react }
+            - { name: JavaScript, icon: devicon/javascript }
+            - { name: Supabase, icon: devicon/supabase }
+            - { name: PostgreSQL, icon: devicon/postgresql }
+            - { name: Vitest, icon: devicon/vitest }
+            - { name: Git, icon: devicon/git }
+          links:
+            - text: GitHub repository
+              url: https://github.com/Jose-Franco22/TeamUp
+          figures:
+            - src: uploads/projects/teamup-browse.png
+              wide: true
+              alt: TeamUp Browse page in dark mode, showing open senior project cards with point scores, the roles each team still needs, current members, and open seats
+              title: Browse Open Projects
+              caption: Students search open projects, see which roles are still unfilled, and how well their skills fit each one.
+            - src: uploads/projects/teamup-team.png
+              alt: TeamUp team page listing the project, its adviser, each member's role and weekly availability, and recent GitHub activity
+              title: Team Page
+              caption: Each team's members, roles, adviser, and recent GitHub commits in one place.
+            - src: uploads/projects/teamup-admin.png
+              alt: TeamUp instructor dashboard with counts of formed and open teams, a table of every team with seats filled and status, and a list of unplaced students
+              title: Instructor Dashboard
+              caption: The instructor tracks every team and finds the students who still need one.
+
         - title: StudyBuddy, a Study Group Finder
           org: Software Engineering Final Project
           date: October 2025 – December 2025
