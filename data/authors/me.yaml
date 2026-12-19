@@ -13,8 +13,8 @@ role: Data Analyst
 bio: |
   Jose Franco is a Data Analyst at University Lands, where he builds SQL,
   SSRS, and Power BI reporting on oil and gas well and production data.
-  He is finishing a B.S. in Computer Science
-  at the University of Texas Rio Grande Valley.
+  He holds a B.S. in Computer Science
+  from the University of Texas Rio Grande Valley.
 
 affiliations:
   - name: University Lands
@@ -38,11 +38,11 @@ education:
   - degree: B.S. Computer Science
     institution: University of Texas Rio Grande Valley
     logo: utrgv.png
-    year: 'Aug 2023 – Dec 2026 (expected)'
+    year: 'Aug 2023 – Dec 2026'
     start: 2023-08-01
     end: 2026-12-31
     summary: |
-      3.82 GPA. Expected graduation December 2026.
+      3.82 GPA. Graduated December 2026.
 
 experience:
   - role: Data Analyst
@@ -50,10 +50,12 @@ experience:
     logo: university-lands.png
     start: 2026-08-01
     summary: |
-      - Build and maintain SSRS reports and Power BI dashboards tracking well performance and oil and gas production data for operations and accounting teams.
-      - Partnered with accounting to build a Power BI dashboard tracking operator payment variances, identifying about 1,000 discrepancies from a single operator over the past year and recovering roughly $5,000.
-      - Developed the company's first cross-application reconciliation report comparing property numbers across 30,000 wells in the accounting and land administration systems, identifying 18,000 unmatched records with 100% accuracy.
-      - Leading query optimization for accounting's Power BI dashboards to resolve memory errors during refresh.
+      - Built Power BI audit dashboards with the accounting department to monitor operator payment and price variances, detecting approximately 1,000 discrepancy records from one operator over a 12-month period, recovering $5,000, and flagging oil and gas price variances by product code for a major operator.
+      - Developed the company's first cross-application reconciliation report comparing property numbers across 30,000 wells in the accounting and land administration systems, identifying 18,000 unmatched records with 100% accuracy and exposing a data gap that had previously gone untracked.
+      - Rebuilt 7 accounting SSRS reports for late payments and penalties, including a new three-level UT-3 Document Penalty report that drills from a category summary to lease- and operator-level detail down to invoices ready to send to operators.
+      - Migrated 8 SSRS reports to Power BI and optimized 5 of the slowest SQL Server queries flagged in SolarWinds DPA, cutting 15–25 minutes of runtime and resolving memory errors during Power BI refresh.
+      - Diagnosed and fixed a false-positive validation step in a monthly SSIS ETL package in Visual Studio that had been blocking data loads for weeks, restoring the data feed.
+      - Built Microsoft 365 Copilot agents for a 4-person data team that draft detailed Azure DevOps user stories and review code, cutting story-writing time by 10–20 minutes per story.
     button:
       text: Download resume
       url: uploads/resume.pdf
