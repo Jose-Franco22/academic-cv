@@ -6,8 +6,8 @@ role: Analista de Datos
 bio: |
   Jose Franco es analista de datos en University Lands, donde desarrolla reportes
   en SQL, SSRS y Power BI sobre datos de pozos y producción de petróleo y gas.
-  Está terminando su licenciatura en Ciencias de la Computación
-  en la University of Texas Rio Grande Valley.
+  Tiene una licenciatura en Ciencias de la Computación
+  de la University of Texas Rio Grande Valley.
 
 links:
   - icon: at-symbol
@@ -28,11 +28,11 @@ education:
   - degree: Licenciatura en Ciencias de la Computación
     institution: University of Texas Rio Grande Valley
     logo: utrgv.png
-    year: 'ago. 2023 – dic. 2026 (prevista)'
+    year: 'ago. 2023 – dic. 2026'
     start: 2023-08-01
     end: 2026-12-31
     summary: |
-      Promedio de 3.82. Graduación prevista en diciembre de 2026.
+      Promedio de 3.82. Graduado en diciembre de 2026.
 
 experience:
   - role: Analista de Datos
@@ -40,10 +40,12 @@ experience:
     logo: university-lands.png
     start: 2026-08-01
     summary: |
-      - Desarrollo y mantengo reportes de SSRS y dashboards de Power BI que dan seguimiento al rendimiento de los pozos y a la producción de petróleo y gas para los equipos de operaciones y contabilidad.
-      - Colaboré con contabilidad para crear un dashboard de Power BI que da seguimiento a las variaciones en los pagos de operadores, identificando cerca de 1,000 discrepancias de un solo operador durante el último año y recuperando aproximadamente $5,000.
-      - Desarrollé el primer reporte de conciliación entre aplicaciones de la empresa, comparando los números de propiedad de 30,000 pozos en los sistemas de contabilidad y de administración de tierras, e identificando 18,000 registros sin coincidencia con 100% de precisión.
-      - Dirijo la optimización de consultas de los dashboards de Power BI de contabilidad para resolver errores de memoria durante la actualización.
+      - Creé dashboards de auditoría en Power BI junto con el departamento de contabilidad para monitorear las variaciones en pagos y precios de los operadores, detectando unos 1,000 registros de discrepancia de un solo operador durante un periodo de 12 meses, recuperando $5,000 y marcando variaciones en el precio del petróleo y gas por código de producto para un operador importante.
+      - Desarrollé el primer reporte de conciliación entre aplicaciones de la empresa, que compara los números de propiedad de 30,000 pozos en los sistemas de contabilidad y de administración de tierras, identificando 18,000 registros sin coincidencia con 100% de precisión y exponiendo una brecha de datos que antes no se rastreaba.
+      - Reconstruí 7 reportes de SSRS de contabilidad para pagos atrasados y penalidades, incluido un nuevo reporte de penalidades UT-3 de tres niveles que va desde un resumen por categoría hasta el detalle por arrendamiento y operador, y llega a las facturas listas para enviar a los operadores.
+      - Migré 8 reportes de SSRS a Power BI y optimicé 5 de las consultas más lentas de SQL Server marcadas en SolarWinds DPA, reduciendo entre 15 y 25 minutos el tiempo de ejecución y resolviendo errores de memoria durante la actualización de Power BI.
+      - Diagnostiqué y corregí un paso de validación con falsos positivos en un paquete mensual de ETL de SSIS en Visual Studio que había bloqueado la carga de datos durante semanas, restableciendo el flujo de datos.
+      - Creé agentes de Microsoft 365 Copilot para un equipo de datos de 4 personas que redactan historias de usuario detalladas en Azure DevOps y revisan código, reduciendo entre 10 y 20 minutos el tiempo de redacción de cada historia.
     button:
       text: Descargar currículum
       url: uploads/resume.pdf
